@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <html lang="zh-TW">
+
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>聖誕快樂！🎄</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>聖誕快樂阿囉哈develop！🎄</title>
   <style>
     body {
       margin: 0;
@@ -51,13 +52,25 @@
     }
 
     @keyframes glow {
-      from { text-shadow: 0 0 10px #ff0000, 0 0 20px #00ff00; }
-      to { text-shadow: 0 0 20px #fff, 0 0 30px #ff8c00; }
+      from {
+        text-shadow: 0 0 10px #ff0000, 0 0 20px #00ff00;
+      }
+
+      to {
+        text-shadow: 0 0 20px #fff, 0 0 30px #ff8c00;
+      }
     }
 
     @keyframes twinkle {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.7; }
+
+      0%,
+      100% {
+        opacity: 1;
+      }
+
+      50% {
+        opacity: 0.7;
+      }
     }
 
     /* 下雪效果 */
@@ -77,14 +90,15 @@
     }
   </style>
 </head>
+
 <body>
 
   <div class="card">
     <h1>聖誕快樂！</h1>
     <div class="tree">🎄</div>
     <p>在這個充滿溫暖與光芒的聖誕季節<br>
-       願你被愛包圍，被幸福填滿<br>
-       新的一年健康快樂、萬事如意！</p>
+      願你被愛包圍，被幸福填滿<br>
+      新的一年健康快樂、萬事如意！</p>
     <p>Merry Christmas & Happy New Year! 🎅✨</p>
     <p style="margin-top:30px;font-size:1rem;">建安^_^</p>
   </div>
@@ -95,7 +109,7 @@
     function createSnowflake() {
       const snowflake = document.createElement('div');
       snowflake.classList.add('snowflake');
-      snowflake.textContent = ['❅', '❆', '✺', '✼', '✽'][Math.floor(Math.random()*5)];
+      snowflake.textContent = ['❅', '❆', '✺', '✼', '✽'][Math.floor(Math.random() * 5)];
       snowflake.style.left = Math.random() * 100 + 'vw';
       snowflake.style.animationDuration = Math.random() * 5 + 5 + 's';
       snowflake.style.opacity = Math.random() * 0.5 + 0.5;
